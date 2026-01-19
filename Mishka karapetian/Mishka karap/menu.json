@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "ფილადელფია როლი",
+    "category": "sushi",
+    "price": 25,
+    "img": "img/sushi.png"
+  },
+  {
+    "id": 2,
+    "title": "კალიფორნია",
+    "category": "sushi",
+    "price": 22,
+    "img": "img/california.png"
+  },
+  {
+    "id": 3,
+    "title": "რამენი ქათმით",
+    "category": "soup",
+    "price": 18,
+    "img": "img/ramen.png"
+  },
+  {
+    "id": 4,
+    "title": "ტომ იამი",
+    "category": "soup",
+    "price": 20,
+    "img": "img/tomyum.png"
+  },
+  {
+    "id": 5,
+    "title": "მწვანე ჩაი",
+    "category": "drink",
+    "price": 5,
+    "img": "img/tea.png"
+  },
+  {
+    "id": 6,
+    "title": "საკე",
+    "category": "drink",
+    "price": 15,
+    "img": "img/sake.png"
+  }
+]

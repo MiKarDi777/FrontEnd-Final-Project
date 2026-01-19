@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakura Taste - Menu</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Sakura Taste <span class="logo-flower">🌸</span></div>
+
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul id="nav-menu">
+                <li><a href="index.html">მთავარი</a></li>
+                <li><a href="menu.html">მენიუ</a></li>
+                <li><a href="order.html">შეკვეთა</a></li>
+                <li><a href="appointment.html">ჯავშანი</a></li>
+                <li><a href="login.html" class="btn-login">შესვლა</a></li>
+            </ul>
+            </nav>
+    </header>
+
+    <section class="menu-section">
+        <div class="container">
+        <h2>ჩვენი მენიუ</h2>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active-btn" data-category="all">ყველა</button>
+            <button class="filter-btn" data-category="sushi">სუში</button>
+            <button class="filter-btn" data-category="soup">წვნიანი</button>
+            <button class="filter-btn" data-category="drink">სასმელი</button>
+        </div>
+
+        <div class="menu-grid" id="menu-container">
+            </div>
+    </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Sakura Taste. ყველა უფლება დაცულია.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
